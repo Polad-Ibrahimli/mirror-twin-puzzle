@@ -2,6 +2,8 @@
 
 A Unity puzzle game for Computer Graphics Assignment 2: one keyboard controls two characters, you and your mirror twin, on either side of a glass wall in a dark cave.
 
+![The cave level: the player in front, cyan gems to collect, red crystals and glowing spike traps to avoid, rocks along the walls and the exit portals at the far end](docs/screenshot.png)
+
 ## How to play
 
 | Key | Action |
