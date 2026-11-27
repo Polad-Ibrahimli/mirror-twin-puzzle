@@ -37,6 +37,10 @@
 sysinfo.txt
 crashlytics-buildid.txt
 
+# Personal notes (study and presentation prep, not for the repository)
+PRESENTATION_FLOW.md
+STUDY_NOTES.md
+
 # OS / editor leftovers
 .DS_Store
 Thumbs.db
